@@ -548,6 +548,26 @@
           }
         },
         {
+          "id": "oculus.properties",
+          "name": "oculus.properties",
+          "type": "File",
+          "artifact": {
+            "size": 269,
+            "url": "https://github.com/mchdistro/naru_bot/raw/main/servers/naru_bot-1.20.1/files/config/oculus.properties",
+            "path": "config/oculus.properties"
+          }
+        },
+        {
+          "id": "options.txt",
+          "name": "options.txt",
+          "type": "File",
+          "artifact": {
+            "size": 5793,
+            "url": "https://github.com/mchdistro/naru_bot/raw/main/servers/naru_bot-1.20.1/files/options.txt",
+            "path": "options.txt"
+          }
+        },
+        {
           "id": "번역팩.zip",
           "name": "번역팩.zip",
           "type": "File",
@@ -556,6 +576,17 @@
             "url": "https://github.com/mchdistro/naru_bot/raw/main/servers/naru_bot-1.20.1/files/resourcepacks/%EB%B2%88%EC%97%AD%ED%8C%A9.zip",
             "MD5": "0f4f7d363729f876e4aed0fea6366ea9",
             "path": "resourcepacks/번역팩.zip"
+          }
+        },
+        {
+          "id": "servers.dat",
+          "name": "servers.dat",
+          "type": "File",
+          "artifact": {
+            "size": 85,
+            "url": "https://github.com/mchdistro/naru_bot/raw/main/servers/naru_bot-1.20.1/files/servers.dat",
+            "MD5": "9ef2a1199ffa261b33e233b43e1514ae",
+            "path": "servers.dat"
           }
         },
         {
